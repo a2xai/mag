@@ -1,0 +1,30 @@
+---
+import MagazineHeader from '../components/MagazineHeader.astro';
+import MagazineFooter from '../components/MagazineFooter.astro';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+  canonical?: string;
+  home?: boolean;
+}
+const { title, description, canonical, home = false } = Astro.props;
+---
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{home ? title : title + ' | AI 따라잡기'}</title>
+    {description && <meta name="description" content={description} />}
+    {canonical && <link rel="canonical" href={canonical} />}
+    {!canonical && <meta name="robots" content="noindex" />}
+  </head>
+  <body>
+    <a class="skip" href="#main">본문으로 건너뛰기</a>
+    <MagazineHeader {home} />
+    <main id="main" tabindex="-1" class="shell"><slot /></main>
+    <MagazineFooter />
+  </body>
+</html>

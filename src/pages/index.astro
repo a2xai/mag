@@ -1,0 +1,32 @@
+---
+import MagazineLayout from '../layouts/MagazineLayout.astro';
+import { publicIssues } from '../lib/publication';
+import { canonicalUrl, issuePath, withBase } from '../lib/paths';
+import { formatKoreanDate } from '../lib/issue-model';
+
+const issues = await publicIssues();
+const base = import.meta.env.BASE_URL;
+const canonical = canonicalUrl(Astro.site, withBase(base));
+---
+<MagazineLayout title="AI 따라잡기" description="AI 활용을 배우고 실무에 적용하는 학습 매거진" {canonical} home>
+  <header class="page-heading">
+    <h1>AI 따라잡기</h1>
+    <p>AI 활용을 배우고 실무에 적용하는 학습 매거진</p>
+  </header>
+  <section aria-labelledby="issues-heading">
+    <h2 id="issues-heading">발행호</h2>
+    {issues.length === 0 ? (
+      <p class="empty-state">아직 발행된 호가 없습니다.</p>
+    ) : (
+      <ul class="issue-list">
+        {issues.map((issue, index) => (
+          <li class="empty-state">
+            <p>{index === 0 && <strong>최신호 · </strong>}{issue.category} · <time datetime={issue.publishedAt}>{formatKoreanDate(issue.publishedAt)}</time></p>
+            <h3><a href={withBase(base, issuePath(issue.slug))}>{issue.title}</a></h3>
+            <p>{issue.summary}</p>
+          </li>
+        ))}
+      </ul>
+    )}
+  </section>
+</MagazineLayout>

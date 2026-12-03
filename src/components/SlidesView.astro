@@ -1,0 +1,22 @@
+---
+import type { Issue } from '../lib/issue-model';
+const { slides } = Astro.props as { slides: Issue['slides'] };
+---
+<section id="slides" class="mode-panel prose" aria-labelledby="slides-heading" data-mode>
+  <h2 id="slides-heading">슬라이드</h2>
+  <nav aria-label="슬라이드 목차" class="toc">
+    <ol>{slides.map(slide => <li><a href={'#slide-' + slide.id}>{slide.title}</a></li>)}</ol>
+  </nav>
+  {slides.map((slide, index) => (
+    <section class="card" id={'slide-' + slide.id} data-slide aria-labelledby={'slide-title-' + slide.id}>
+      <p>{index + 1} / {slides.length}</p>
+      <h3 id={'slide-title-' + slide.id}>{slide.title}</h3>
+      <ul>{slide.points.map(point => <li>{point}</li>)}</ul>
+      <nav aria-label="슬라이드 이동" class="toc">
+        {index > 0 && <a href={'#slide-' + slides[index - 1].id}>이전</a>}{' '}
+        {index + 1 < slides.length && <a href={'#slide-' + slides[index + 1].id}>다음</a>}{' '}
+        <a href={'#section-' + slide.sectionId}>본문에서 읽기</a>
+      </nav>
+    </section>
+  ))}
+</section>

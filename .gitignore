@@ -155,3 +155,13 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Magazine local output and private material
+/playwright-report/
+/test-results/
+/playwright/.cache/
+/fixtures/
+/local/
+*.tmp
+*.local
+.env.example
