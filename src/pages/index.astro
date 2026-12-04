@@ -1,40 +1,45 @@
 ---
-import MagazineLayout from '../layouts/MagazineLayout.astro';
-import { publicIssues } from '../lib/publication';
-import { canonicalUrl, issuePath, withBase } from '../lib/paths';
-import { formatKoreanDate } from '../lib/issue-model';
-
-const issues = await publicIssues();
-const base = import.meta.env.BASE_URL;
-const canonical = canonicalUrl(Astro.site, withBase(base));
+import '../styles/magazine-home.css';
+const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 ---
-<MagazineLayout title="AI 따라잡기" description="AI 활용을 배우고 실무에 적용하는 학습 매거진" {canonical} home>
-  <header class="page-heading">
-    <h1>AI 따라잡기</h1>
-    <p>AI 활용을 배우고 실무에 적용하는 학습 매거진</p>
-  </header>
-  <section aria-labelledby="weekly-heading">
-    <h2 id="weekly-heading">주간뉴스</h2>
-    <article class="empty-state">
-      <p>WEEKLY AI BRIEFING · No.001 · 2026.12.05 발행 예정</p>
-      <h3><a href={withBase(base, 'releases/weekly/no001/v2.2/index.html')}>일상과 업무 속으로 더 깊이 들어온 AI</a></h3>
-      <p>개인 비서에서 스마트워치, 기업 데이터센터까지</p>
-    </article>
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="새로운 AI를 발견하고 이해하고 내 일에 적용하는 실용적인 AI 매거진">
+  <title>AI 따라잡기 MAGAZINE | Home</title><link rel="canonical" href="https://a2xai.github.io/mag/">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="header" id="top"><div class="shell header-inner">
+  <a class="masthead" href="index.html" aria-label="AI 따라잡기 매거진 홈"><span class="mast-title">AI 따라잡기 <b>MAGAZINE</b></span><small>한국AI활용센터 · AI LEARNING JOURNAL</small></a>
+  <nav class="desktop-nav" aria-label="주 메뉴"><a href="#featured">특집</a><a href="#trend">트렌드 리포트</a><a href="#weekly">주간뉴스</a></nav>
+  <details class="mobile-menu"><summary aria-label="메뉴 열기"><span></span><span></span><span></span></summary><nav aria-label="모바일 메뉴"><a href="#featured">특집</a><a href="#trend">트렌드 리포트</a><a href="#weekly">주간뉴스</a></nav></details>
+</div></header>
+<main id="main" class="shell" tabindex="-1">
+  <div class="edition-line"><div><span class="dot"></span> THE AI LEARNING JOURNAL</div><span>새로운 AI를 발견하고, 이해하고, 활용하다.</span></div>
+  <section id="featured" class="hero" aria-labelledby="featured-title">
+    <div class="hero-copy"><div class="kicker"><span>FEATURED ISSUE</span><span class="pill">VOL.001 · 창간호</span></div>
+      <h1 id="featured-title">나만의 AI 비서가<br class="desktop-break"> 생겼다</h1>
+      <p class="hero-sub">ChatGPT Dots 활용 가이드</p><div class="rule"></div>
+      <p class="hero-desc">질문에 답하는 AI에서, 함께 일하는 AI로.<br>당신의 첫 AI 비서에게 맡길 일을 찾아보세요.</p>
+      <a class="primary" href="releases/chatgpt-dots/v0.7/index.html#quick">특집 읽기 <span aria-hidden="true">→</span></a>
+      <div class="hero-meta">AI 에이전트 <span>·</span> 2026.12</div>
+    </div>
+    <figure class="hero-art"><img src="releases/chatgpt-dots/v0.7/assets/illustrations/quick-reference-header.webp" alt="노트북으로 AI 비서와 협업하는 전문가의 에디토리얼 일러스트" width="1440" height="824" fetchpriority="high"><figcaption>ILLUSTRATION · AI CATCH-UP</figcaption></figure>
   </section>
-  <section aria-labelledby="issues-heading">
-    <h2 id="issues-heading">발행호</h2>
-    {issues.length === 0 ? (
-      <p class="empty-state">아직 발행된 호가 없습니다.</p>
-    ) : (
-      <ul class="issue-list">
-        {issues.map((issue, index) => (
-          <li class="empty-state">
-            <p>{index === 0 && <strong>최신호 · </strong>}{issue.category} · <time datetime={issue.publishedAt}>{formatKoreanDate(issue.publishedAt)}</time></p>
-            <h3><a href={withBase(base, issuePath(issue.slug))}>{issue.title}</a></h3>
-            <p>{issue.summary}</p>
-          </li>
-        ))}
-      </ul>
-    )}
+  <section class="learning" aria-labelledby="learning-title"><div class="section-head compact"><div><span class="eyebrow">CHOOSE YOUR EXPERIENCE</span><h2 id="learning-title">나에게 맞는 읽기 방식</h2></div><p>동일한 주제, 세 가지 학습 경험</p></div>
+    <div class="mode-grid">
+      <a class="mode-card" href="releases/chatgpt-dots/v0.7/index.html#quick"><div class="mode-icon blue"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M27 5 10 27h13l-2 16 17-23H25l2-15Z" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg></div><div><span class="mode-label">Quick <small>3분</small></span><h3>핵심만 빠르게</h3><p>바쁜 날에도 새로운 AI 발견</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+      <a class="mode-card" href="releases/chatgpt-dots/v0.7/index.html#slides/1"><div class="mode-icon teal"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="7" y="8" width="34" height="26" rx="3" stroke="currentColor" stroke-width="3"/><path d="M24 34v8m-9 0h18M15 25l7-7 5 5 7-8" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><span class="mode-label">Slides <small>15~20분</small></span><h3>체계적으로 학습</h3><p>한 장씩 핵심 개념 정복</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+      <a class="mode-card" href="releases/chatgpt-dots/v0.7/index.html#explore"><div class="mode-icon gold"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="17" stroke="currentColor" stroke-width="3"/><path d="m32 16-5 11-11 5 5-11 11-5Z" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg></div><div><span class="mode-label">Explore <small>실무 활용</small></span><h3>내 일에 바로 적용</h3><p>사례·실습·프롬프트로 실행</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
   </section>
-</MagazineLayout>
+  <section class="archive" id="new-series"><div class="section-head"><div><span class="eyebrow">LATEST BRIEFING</span><h2>이번 주 AI 활용의 변화</h2></div><span class="count">2026.12.04 취재 기준</span></div><div class="series-grid"><article class="series weekly" id="weekly"><span class="eyebrow">WEEKLY NEWS · No.001</span><div class="series-number">01—05</div><h3>일상과 업무 속으로 더 깊이 들어온 AI</h3><p>개인 비서에서 스마트워치, 기업 데이터센터까지</p><span class="series-date">12월 5일 발행 예정</span><a href="releases/weekly/no001/v2.2/index.html">주간뉴스 미리 읽기 →</a></article><article class="series trend" id="trend"><span class="eyebrow">TREND REPORT · TR.001</span><div class="trend-teaser"><span>COMING SOON</span><strong>TR.001</strong><span>AI ASSISTANT MARKET</span></div><h3>AI 비서, 본격적인 경쟁 돌입</h3><p>네 서비스 비교와 2027년 전망. 별도 트렌드 리포트로 다룹니다.</p><span class="pending-label">발행 준비 중</span></article></div><div class="coming"><span class="eyebrow">COMING SOON</span><b>모두의 AI</b><span>12월 15일 출시 예정 · 출시 후 특집으로 만나요.</span></div></section><section id="archive" class="archive" aria-labelledby="archive-title"><div class="section-head"><div><span class="eyebrow">THE ARCHIVE</span><h2 id="archive-title">지난 호부터 최신호까지</h2></div><span class="count">02 CONTENTS</span></div>
+    <div class="archive-grid"><a class="issue-card" href="releases/chatgpt-dots/v0.7/index.html#quick"><img src="releases/chatgpt-dots/v0.7/assets/illustrations/cover.webp" alt="AI 비서와 업무를 계획하는 창간호 일러스트" width="1440" height="810" loading="lazy"><div class="issue-content"><div class="issue-meta"><b>VOL.001</b><span>AI 에이전트</span></div><h3>나만의 AI 비서가 생겼다</h3><p>ChatGPT Dots 활용 가이드</p><span class="issue-link">읽기 시작 <span aria-hidden="true">→</span></span></div></a>
+    <a class="issue-card weekly-archive" href="releases/weekly/no001/v2.2/index.html"><div class="weekly-thumb">WEEKLY<br><strong>No.001</strong></div><div class="issue-content"><div class="issue-meta"><b>No.001</b><span>주간뉴스</span></div><h3>일상과 업무 속으로 더 깊이 들어온 AI</h3><p>한 주의 AI 활용 소식</p><span class="issue-link">읽기 시작 →</span></div></a></div></section>
+  <section id="about" class="about" aria-labelledby="about-title"><span class="eyebrow">ABOUT THE MAGAZINE</span><div><h2 id="about-title">AI를 아는 것과<br>활용하는 것은 다릅니다.</h2><p>AI 따라잡기는 새로운 AI 기술을 발견하는 데서 끝나지 않습니다. 강사, 코치, 컨설턴트와 AI 학습자가 자신의 일과 삶에 AI를 적용할 수 있도록 돕는 실용적인 학습 매거진입니다.</p></div></section>
+</main>
+<footer class="footer"><div class="shell"><div class="footer-main"><div><span class="eyebrow">LET'S CONNECT</span><h2>AI 활용에 대해 궁금한 점이 있으신가요?</h2><p>최강석 | 한국AI활용센터 대표 · AI 활용코치</p></div><div class="footer-actions"><a href="https://open.kakao.com/o/sBYg4yah">1:1 카카오톡 상담 ↗</a><a href="https://ai4you.co.kr">한국AI활용센터 Academy ↗</a></div></div><div class="footer-bottom"><span>© 2026 한국AI활용센터. All rights reserved.</span><a href="#top">맨 위로 ↑</a></div></div></footer>
+<script is:inline src={base + "assets/shared/js/home.js"} defer></script>
+</body></html>
