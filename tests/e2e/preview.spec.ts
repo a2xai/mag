@@ -15,7 +15,7 @@ for (const width of [360, 390, 768, 1024, 1440]) {
     expect((await masthead.boundingBox())?.height).toBeGreaterThanOrEqual(44);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
     await expect(page.locator('#weekly a')).toHaveAttribute('href', 'releases/weekly/no001/v2.2/index.html');
-    await expect(page.locator('#trend a')).toHaveCount(0);
+    await expect(page.locator('#trend a')).toHaveAttribute('href', 'releases/trend/tr001/v1.1/index.html#quick');
     const missing = await page.goto('/mag/does-not-exist/');
     expect(missing?.status()).toBe(404);
     await expect(page.getByRole('heading', { name: '페이지를 찾을 수 없습니다' })).toBeVisible();
