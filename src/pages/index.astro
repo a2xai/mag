@@ -13,6 +13,14 @@ const canonical = canonicalUrl(Astro.site, withBase(base));
     <h1>AI 따라잡기</h1>
     <p>AI 활용을 배우고 실무에 적용하는 학습 매거진</p>
   </header>
+  <section aria-labelledby="weekly-heading">
+    <h2 id="weekly-heading">주간뉴스</h2>
+    <article class="empty-state">
+      <p>WEEKLY AI BRIEFING · No.001 · 2026.12.05 발행 예정</p>
+      <h3><a href={withBase(base, 'releases/weekly/no001/v2.2/index.html')}>일상과 업무 속으로 더 깊이 들어온 AI</a></h3>
+      <p>개인 비서에서 스마트워치, 기업 데이터센터까지</p>
+    </article>
+  </section>
   <section aria-labelledby="issues-heading">
     <h2 id="issues-heading">발행호</h2>
     {issues.length === 0 ? (
