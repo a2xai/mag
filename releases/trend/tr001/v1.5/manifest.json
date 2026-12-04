@@ -1,0 +1,20 @@
+{
+  "sourceContentId": "TR.001",
+  "slug": "ai-assistant-competition",
+  "title": "AI 비서, 본격적인 경쟁 돌입",
+  "summary": "글로벌 빅테크와 스타트업이 펼치는 AI 에이전트 경쟁",
+  "type": "trend",
+  "version": "1.5",
+  "publishedAt": null,
+  "updatedAt": "2026-12-05",
+  "url": null,
+  "image": "assets/illustrations/cover.webp",
+  "sourceCommit": null,
+  "checksum": null,
+  "status": "approved-preview",
+  "shareImage": "assets/share-card.png",
+  "relatedIds": [
+    "001",
+    "No.001"
+  ]
+}

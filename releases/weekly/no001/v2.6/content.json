@@ -1,0 +1,199 @@
+{
+  "id": "No.001",
+  "version": "2.6",
+  "title": "일상과 업무 속으로 더 깊이 들어온 AI",
+  "subtitle": "개인 비서에서 스마트워치, 기업 데이터센터까지",
+  "news": [
+    {
+      "n": 1,
+      "brand": "OpenAI · ChatGPT Dots",
+      "title": "나만의 AI 비서, ChatGPT Plus로 확대",
+      "short": "Plus 사용자까지 확대",
+      "point": "반복 업무를 맡기는 개인 비서",
+      "date": "12.02",
+      "status": "지원 지역 · 만 18세 이상",
+      "color": "#087E8B",
+      "icon": "dots",
+      "body": "OpenAI는 Dots를 Plus 이용자까지 확대했다. 관심사와 역할을 기억하고 대화 사이에도 지속적인 업무를 수행하는 개인 비서다. Activity 화면은 순차 제공된다.",
+      "why": "일회성 질문 중심에서 지속적인 위임과 협업으로 AI 활용 방식이 바뀌고 있다.",
+      "use": "강의 관련 최신 자료를 주간 단위로 수집하도록 요청하고, 출처와 활용 아이디어를 함께 보고하도록 기준을 정해 보자.",
+      "limit": "연령·지원 지역·계정 및 연결 앱의 권한을 확인하고 외부 발송 등 중요한 행동은 직접 승인한다.",
+      "sources": [
+        [
+          "OpenAI 공식 발표",
+          "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+        ],
+        [
+          "릴리스 노트",
+          "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "brand": "Google · Gemini 4 Live",
+      "title": "더 빠르고 자연스러워진 실시간 AI, Gemini 4 Live",
+      "short": "실시간 음성과 번역 강화",
+      "point": "외국어 대화·발표 연습",
+      "date": "12.02",
+      "status": "제품별 순차 제공",
+      "color": "#2563EB",
+      "icon": "voice",
+      "body": "Gemini 4 Live와 Live Translate가 공개됐다. 구글 발표 기준 첫 음성 출력 시간은 이전 세대의 3분의 1 미만으로 줄었으며 70개 이상 언어의 번역을 지원한다.",
+      "why": "대화의 지연이 줄면서 언어 장벽과 실시간 협업의 불편을 줄일 가능성이 커졌다.",
+      "use": "외국어 발표를 준비하는 강사라면 실제 대화 상황을 설정해 질문·답변·발음 피드백을 연습해 보자.",
+      "limit": "앱·API·번역·Meet의 제공 시점과 지원 조건은 서로 다를 수 있다. 성능 수치는 공급자 발표 기준이다.",
+      "sources": [
+        [
+          "Google 공식 발표",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        ]
+      ]
+    },
+    {
+      "n": 3,
+      "brand": "Anthropic · Claude for Apple Watch",
+      "title": "이제 손목에서 만나는 AI, Claude for Apple Watch",
+      "short": "Apple Watch 전용 앱 출시",
+      "point": "손목에서 음성 대화·승인",
+      "date": "12.01",
+      "status": "모든 요금제 · 기기 조건",
+      "color": "#AE573F",
+      "icon": "watch",
+      "body": "Claude의 Apple Watch 앱이 정식 출시됐다. 무료 요금제를 포함한 모든 요금제에서 음성 대화와 기존 대화 이어가기, 도구 실행 승인 등을 지원한다.",
+      "why": "별도로 스마트폰을 꺼내지 않고도 필요한 순간에 AI와 대화를 이어갈 수 있다.",
+      "use": "이동 중 떠오른 강의 질문을 Claude와 논의하거나 고객 미팅 직전에 질문 후보를 점검하는 데 적용해 보자.",
+      "limit": "watchOS 26 이상과 연동 iPhone 필요. 권한에 따라 일정·위치를 조회할 수 있지만 워치에서 일정이나 리마인더를 직접 변경할 수 없다. Enterprise는 관리자 설정 및 조직 조건에 따른다.",
+      "sources": [
+        [
+          "Anthropic 발표",
+          "https://claude.com/changelog/claude-comes-to-apple-watch"
+        ],
+        [
+          "사용 안내",
+          "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+        ]
+      ]
+    },
+    {
+      "n": 4,
+      "brand": "AWS · Anthropic · OpenAI",
+      "title": "기업 내부로 들어온 생성형 AI, AWS의 새로운 전략",
+      "short": "Claude·OpenAI 온프레미스 확대",
+      "point": "민감한 데이터를 내부에서 처리",
+      "date": "12.01–02",
+      "status": "기업용 인프라 · 조건 확인",
+      "color": "#3E6481",
+      "icon": "server",
+      "body": "AWS는 AI Factories를 통해 기업 자체 데이터센터에서 Claude 모델을 사용할 수 있도록 처음 제공한다고 발표했다. OpenAI 모델도 같은 방식으로 고객 데이터센터에 제공하는 협력 확대를 발표했다.",
+      "why": "데이터 주권과 보안 요구로 외부 클라우드 도입이 어려운 기업에 새로운 선택지가 생겼다.",
+      "use": "기업 AX 컨설팅에서는 업무별 데이터 민감도와 내부 처리 필요성을 분류하고, 기존 클라우드 및 온프레미스 대안을 비교해 볼 만하다.",
+      "limit": "AWS가 관리하는 전용 기업 인프라 방식이며 일반 PC에 모델을 내려받아 쓰는 방식이 아니다. 비용·지역·구축 조건은 AWS 상담 필요. Claude Managed Agents는 프리뷰.",
+      "sources": [
+        [
+          "AWS 공식 발표",
+          "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
+        ],
+        [
+          "OpenAI 공식 발표",
+          "https://openai.com/index/openai-aws-reinvent-2026/"
+        ]
+      ]
+    },
+    {
+      "n": 5,
+      "brand": "Anthropic · Claude Design",
+      "title": "디자인 도구를 품은 Claude",
+      "short": "Claude Design 본체에 통합",
+      "point": "대화 안에서 디자인·콘텐츠 제작",
+      "date": "12.01",
+      "status": "전 요금제 · 이전은 순차 적용",
+      "color": "#76529B",
+      "icon": "design",
+      "body": "Claude Design이 Claude의 Artifacts 안으로 통합됐다. 모든 요금제에서 디자인 기능을 활용할 수 있으며 기존 독립 사이트는 12월 14일 종료 예정이다.",
+      "why": "대화와 콘텐츠 제작이 단일 작업 공간으로 가까워졌다. 강의와 컨설팅 자료를 만드는 사람에게 특히 실용적이다.",
+      "use": "간단한 강의용 안내 화면이나 콘텐츠 시안을 만들고, 기존 디자인 프로젝트가 있다면 이전 또는 ZIP 백업을 확인하자.",
+      "limit": "유료 요금제의 프로젝트 이전은 순차 제공된다. 이전 시 기존 대화와 댓글은 포함되지 않으며 이전을 되돌릴 수 없으므로 백업을 먼저 점검한다.",
+      "sources": [
+        [
+          "Anthropic 공식 발표",
+          "https://claude.com/changelog/claude-design-has-moved-into-claude"
+        ]
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "TREND REPORT | AI 비서, 본격적인 경쟁 돌입",
+      "body": "ChatGPT Dots, Grok Bot, Meta Muse, Pickle AI가 개인화·협업·일상·생활 대행을 중심으로 경쟁하고 있다. 2027년 전망을 포함한 별도 리포트 TR.001에서 각 서비스의 차이와 활용 방향을 확인할 수 있다.",
+      "id": "extra-1"
+    },
+    {
+      "heading": "NEWS DIGEST | 놓치기 아까운 소식",
+      "body": "**Google Pillowfort 게임 제작 서비스 (12.03)**\n\n실험형 게임 제작 캔버스가 7개 국가에 우선 제공된다. 한국은 대기 목록 대상이므로 실제 이용이 가능해지면 교육 콘텐츠 제작 관점에서 다시 살펴볼 만하다. [Google 공식 발표](https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/)\n\n**ChatGPT에서 플러그인을 직접 편집한다 (12.03)**  \n플러그인 편집 권한이 있는 사용자는 기존 대화 없이 플러그인의 설명, 이름이나 스킬을 편집할 수 있게 됐다. 여러 업무용 플러그인을 운영하는 강사나 컨설턴트라면 수정 작업 흐름을 점검해 보자. [공식 릴리스 노트](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)\n\n**OpenAI·Salesforce, AI 기반 고객관리 협력 확대 (12.02)**  \nSalesforce 연계 플러그인의 베타 업데이트로 영업·마케팅·수익 운영 관련 업무를 ChatGPT 및 Dots에서 지원하는 범위가 확대된다. 고객관리 자동화 설계 사례로 참고할 만하다. 실제 연결 및 변경 권한은 조직 설정과 기존 Salesforce 규칙에 따른다. [공식 발표](https://openai.com/index/expanding-our-salesforce-partnership/)\n\n**AWS, 기업용 AI 에이전트 기반 강화 (12.01)**  \nAWS는 re:Invent에서 Amazon Ergo 모델과 에이전트의 행동 범위를 관리하는 AWS Greenlight 등을 공개했다. AI를 기업 업무에 도입할 때 결과의 품질뿐 아니라 권한과 책임을 설계해야 한다는 메시지를 담고 있다. Greenlight는 프리뷰 단계다. [AWS 공식 발표](https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/)\n\n**ChatGPT 스마트폰 화면 개편 (12.02)**  \nPlus·Pro·Business 사용자를 대상으로 자주 쓰는 기능을 탭에 고정할 수 있는 새 모바일 인터페이스가 순차 적용된다. 스마트폰 활용 교육에서는 계정마다 화면이 다를 수 있음을 안내하고 실습 화면을 재확인하자. [공식 릴리스 노트](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)\n\n**Anthropic, 2026년 미국 중간선거의 Claude 이용 연구 공개 (12.03)**\n\nAnthropic은 선거 기간 Claude 이용 양상을 분석한 연구를 발표했다. AI를 이용한 정보 탐색과 판단 지원을 이해하는 참고 자료이며 제품 출시 뉴스는 아니다. [공식 연구](https://www.anthropic.com/research/2026-midterms)",
+      "id": "extra-2"
+    },
+    {
+      "heading": "COMING SOON | 모두의 AI 특집 예고",
+      "body": "### 대한민국 ‘모두의 AI’, 12월 15일 출범 예고\n\n**12.02 · 국내 AI · 출시 예정**\n\n과학기술정보통신부는 국내 AI 모델을 활용한 대국민 AI 서비스를 ‘모두의 AI’로 확정했다. 12월 15일 SKT의 에이닷올, 카카오의 톡톡박사, KT의 이음큐브가 함께 출시될 예정이다.\n\nAI에 처음 입문하는 사람에게 더 다양한 선택지가 생긴다는 점에서 교육 현장의 변화가 기대된다. 출시 후에는 동일한 질문과 업무 과제를 국내외 서비스에 적용해 정확성, 편리성, 접근성을 비교해 볼 만하다. 아직 출시 전이므로 세부 이용 조건과 실제 기능은 정식 서비스에서 확인해야 한다. 한국AI활용센터는 출시 후 별도 특집으로 다룰 예정이다.\n\n출처: [과학기술정보통신부 보도자료(12.02)](https://m.korea.kr/briefing/pressReleaseView.do?gubun=pressRelease&newsId=156791892&pageIndex=1&repCode=)",
+      "id": "extra-3"
+    },
+    {
+      "heading": "CHANGE WATCH | 다가오는 서비스 변경",
+      "body": "**Google Flow 기존 영상 모델 지원 종료 안내 (12.05 예정)**  \n공식 도움말에 따르면 Veo 3.1 Fast, Veo 3.1 Quality, Omni Flash 1.1의 지원 종료가 12월 5일로 예고됐다. 신규 작업에는 Omni Flash 1.2 또는 Veo 3.1 Lite를 검토하자. 요금제별 기능과 크레딧이 다르므로 영상 제작 교육의 실습 자료를 확인할 시점이다. 공지 최초 게시일 미확인으로 주간 신규 발표와 구분했다. [Google Flow 도움말](https://support.google.com/flow/answer/16352836?hl=en)\n\n**Claude Sonnet 4.6 모델 선택 변경 (12.08 예정)**\n\nAnthropic 도움말은 Free·Pro·Max·Ultra의 Claude 모델 선택기에서 Sonnet 4.6을 제외할 예정이라고 안내한다. 강의용 모델 선택 화면을 확인하자. [공식 도움말](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector)",
+      "id": "extra-4"
+    },
+    {
+      "heading": "AI TOOL PICK | 이번 주 추천 도구",
+      "body": "**ChatGPT Dots**\n\n반복 업무를 한 가지 정해 AI 비서에게 맡겨보자. 예를 들어 매주 강의 소재 후보를 수집하고, 출처와 활용 아이디어를 함께 정리하게 할 수 있다. 해당 기능을 이용할 수 있는 계정이라면 [chatgpt.com/dots](https://chatgpt.com/dots)에서 시작할 수 있다.\n\n관련 특집: AI 따라잡기 VOL.001 ‘나만의 AI 비서가 생겼다’ (별도 특집 안내).",
+      "id": "extra-5"
+    },
+    {
+      "heading": "ACTION LAB | 이번 주 실천 미션",
+      "body": "**반복 업무 한 가지를 AI 비서에게 위임하기**\n\n1. 반복되는 업무 5개를 적는다.\n2. 외부 발송이나 중요 파일 변경이 필요하지 않은 저위험 업무 하나를 선택한다.\n3. 업무 목표, 결과 형식, 확인 주기와 승인 범위를 정한다.\n4. 결과를 검토하고 다음 업무에 반영한다.\n\n복사용 프롬프트:\n\n> 너는 나의 AI 업무 비서다. 내가 하는 반복 업무를 파악하기 위해 먼저 필요한 질문을 해줘. 지원할 수 있는 업무 5가지를 추천하고, 그중 가장 부담 없이 시작할 업무 하나의 실행 계획을 제안해줘. 실제 실행 전에 나와 역할·기준·권한을 합의하고, 외부 발송이나 중요한 변경은 반드시 내 승인을 받아.",
+      "id": "extra-6"
+    },
+    {
+      "heading": "EDITOR'S INSIGHT | 이번 주의 관점",
+      "body": "AI 활용 역량은 좋은 질문을 만드는 데서 끝나지 않는다. 무엇을 맡길지 판단하고, 어떤 결과가 좋은지 기준을 세우며, AI와 사람이 어떻게 책임을 나눌지 설계하는 역량으로 확장되고 있다.\n\n*편집부 제안 의견. 최강석 코치 실명 칼럼으로 전환하려면 별도 승인.*",
+      "id": "extra-7"
+    },
+    {
+      "heading": "AI 활용에 대해 궁금한 점이 있으신가요?",
+      "body": "최강석 | 한국AI활용센터 대표 · AI 활용코치  \n[1:1 카카오톡 상담](https://open.kakao.com/o/sBYg4yah) · [한국AI활용센터 Academy](https://ai4you.co.kr)\n\n---\n\n취재 기간 2026.11.28~12.04(확인 시점까지). 배포 시점에 변경될 수 있는 이용 조건은 공식 안내를 확인한다. © 2026 한국AI활용센터.",
+      "id": "extra-8"
+    }
+  ],
+  "quickEditorial": {
+    "insights": [
+      {
+        "n": "01",
+        "label": "능동화",
+        "en": "DELEGATION",
+        "from": "질문하고 답을 받기",
+        "to": "역할을 맡기고 결과를 검토하기",
+        "meaning": "AI 활용 역량의 중심이 질문 작성에서 업무 설계와 위임으로 확장된다.",
+        "signal": "관찰 근거 · Dots Plus 확대"
+      },
+      {
+        "n": "02",
+        "label": "생활 밀착화",
+        "en": "AMBIENT AI",
+        "from": "화면을 열고 입력하기",
+        "to": "필요한 순간에 대화하기",
+        "meaning": "AI와 만나는 순간과 장소가 넓어지면서 음성·웨어러블 이용 가치를 다시 생각하게 된다.",
+        "signal": "관찰 근거 · Gemini Live / Claude Watch"
+      },
+      {
+        "n": "03",
+        "label": "업무 내재화",
+        "en": "EMBEDDED AI",
+        "from": "별도 도구로 활용하기",
+        "to": "일하는 환경 안에 통합하기",
+        "meaning": "콘텐츠 제작과 기업 시스템에서 AI의 도입 기준은 기능 자체를 넘어 업무 흐름 및 데이터 통제로 이동한다.",
+        "signal": "관찰 근거 · Claude Design / AWS"
+      }
+    ],
+    "action": "반복 업무 하나를 AI 비서에게 맡기고 결과 검토. 외부 발송은 직접 승인."
+  }
+}

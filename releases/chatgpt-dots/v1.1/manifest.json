@@ -1,0 +1,19 @@
+{
+  "sourceContentId": "001",
+  "slug": "chatgpt-dots",
+  "title": "나만의 AI 비서가 생겼다",
+  "summary": "질문에 답하는 AI에서, 목표를 기억하고 함께 일하는 AI로. 당신의 첫 AI 비서에게 맡길 일을 찾아보자.",
+  "version": "1.1",
+  "publishedAt": null,
+  "updatedAt": "2026-12-05",
+  "url": null,
+  "image": "assets/illustrations/quick-reference-header.webp",
+  "sourceCommit": null,
+  "checksum": null,
+  "status": "approved-preview",
+  "shareImage": "assets/share-card.png",
+  "relatedIds": [
+    "TR.001",
+    "No.001"
+  ]
+}
