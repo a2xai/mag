@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mag.a2x.kr/sitemap.xml

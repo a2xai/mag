@@ -1,0 +1,7 @@
+{
+  "name": "a2x-magazine",
+  "compatibility_date": "2026-12-01",
+  "observability": {"enabled": true},
+  "assets": {"directory": "./dist"},
+  "routes": [{"pattern": "mag.a2x.kr", "custom_domain": true}]
+}
