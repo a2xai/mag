@@ -1,22 +1,18 @@
----
-import '../styles/magazine-home.css';
-const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
----
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="새로운 AI를 발견하고 이해하고 내 일에 적용하는 실용적인 AI 매거진">
-  <title>AI 따라잡기 MAGAZINE | Home</title><link rel="canonical" href="https://a2xai.github.io/mag/">
+  <title>AI 따라잡기 MAGAZINE | Home</title><link rel="stylesheet" href="assets/shared/css/home.css">
 </head>
 <body>
-<a class="skip" href="#main">본문으로 건너뛰기</a>
+<a class="skip" href="#main">본문 바로가기</a>
 <header class="header" id="top"><div class="shell header-inner">
   <a class="masthead" href="index.html" aria-label="AI 따라잡기 매거진 홈"><span class="mast-title">AI 따라잡기 <b>MAGAZINE</b></span><small>한국AI활용센터 · AI LEARNING JOURNAL</small></a>
   <nav class="desktop-nav" aria-label="주 메뉴"><a href="#featured">특집</a><a href="#trend">트렌드 리포트</a><a href="#weekly">주간뉴스</a></nav>
   <details class="mobile-menu"><summary aria-label="메뉴 열기"><span></span><span></span><span></span></summary><nav aria-label="모바일 메뉴"><a href="#featured">특집</a><a href="#trend">트렌드 리포트</a><a href="#weekly">주간뉴스</a></nav></details>
 </div></header>
-<main id="main" class="shell" tabindex="-1">
+<main id="main" class="shell">
   <div class="edition-line"><div><span class="dot"></span> THE AI LEARNING JOURNAL</div><span>새로운 AI를 발견하고, 이해하고, 활용하다.</span></div>
   <section id="featured" class="hero" aria-labelledby="featured-title">
     <div class="hero-copy"><div class="kicker"><span>FEATURED ISSUE</span><span class="pill">VOL.001 · 창간호</span></div>
@@ -41,5 +37,5 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
   <section id="about" class="about" aria-labelledby="about-title"><span class="eyebrow">ABOUT THE MAGAZINE</span><div><h2 id="about-title">AI를 아는 것과<br>활용하는 것은 다릅니다.</h2><p>AI 따라잡기는 새로운 AI 기술을 발견하는 데서 끝나지 않습니다. 강사, 코치, 컨설턴트와 AI 학습자가 자신의 일과 삶에 AI를 적용할 수 있도록 돕는 실용적인 학습 매거진입니다.</p></div></section>
 </main>
 <footer class="footer"><div class="shell"><div class="footer-main"><div><span class="eyebrow">LET'S CONNECT</span><h2>AI 활용에 대해 궁금한 점이 있으신가요?</h2><p>최강석 | 한국AI활용센터 대표 · AI 활용코치</p></div><div class="footer-actions"><a href="https://open.kakao.com/o/sBYg4yah">1:1 카카오톡 상담 ↗</a><a href="https://ai4you.co.kr">한국AI활용센터 Academy ↗</a></div></div><div class="footer-bottom"><span>© 2026 한국AI활용센터. All rights reserved.</span><a href="#top">맨 위로 ↑</a></div></div></footer>
-<script is:inline src={base + "assets/shared/js/home.js"} defer></script>
+<script src="assets/shared/js/home.js" defer></script>
 </body></html>

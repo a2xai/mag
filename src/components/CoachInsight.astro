@@ -1,9 +1,0 @@
----
-import type { Issue } from '../lib/issue-model';
-const { insight } = Astro.props as { insight: NonNullable<Issue['coachInsight']> };
----
-<aside class="card coach" aria-label="코치 인사이트">
-  <h3>코치 인사이트</h3>
-  <p>{insight.author}</p>
-  <p>{insight.body}</p>
-</aside>
