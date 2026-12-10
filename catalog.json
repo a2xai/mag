@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_revision": 2,
+  "catalog_revision": 3,
   "site": {
     "mode": "production",
     "base_url_candidate": "https://mag.a2x.kr/",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-10",
     "canonical_base_url": "https://mag.a2x.kr/"
   },
   "items": [
@@ -97,9 +97,9 @@
       ],
       "latest_path": "releases/weekly/no001/v2.6/index.html",
       "thumbnail": "releases/weekly/no001/v2.6/assets/share-card.png",
-      "status": "preview",
-      "published_at": null,
-      "updated_at": "2026-12-05",
+      "status": "published",
+      "published_at": "2026-12-05",
+      "updated_at": "2026-12-10",
       "share_image": "releases/weekly/no001/v2.6/assets/share-card.png",
       "related_ids": [
         "001",
