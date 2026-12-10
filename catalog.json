@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_revision": 3,
+  "catalog_revision": 4,
   "site": {
     "mode": "production",
     "base_url_candidate": "https://mag.a2x.kr/",
@@ -28,9 +28,9 @@
       ],
       "latest_path": "releases/chatgpt-dots/v1.1/index.html",
       "thumbnail": "releases/chatgpt-dots/v1.1/assets/illustrations/quick-reference-header.webp",
-      "status": "preview",
-      "published_at": null,
-      "updated_at": "2026-12-05",
+      "status": "published",
+      "published_at": "2026-12-05",
+      "updated_at": "2026-12-10",
       "share_image": "releases/chatgpt-dots/v1.1/assets/share-card.png",
       "related_ids": [
         "TR.001",
